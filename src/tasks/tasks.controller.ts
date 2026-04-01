@@ -8,7 +8,11 @@ export class TasksController {
   constructor(private readonly tasksService: TasksService) {}
 
   @Get()
-  findAll() { return this.tasksService.findAll(); }
+  findAll() 
+  { 
+    console.log('--- Alguien está consultando todas las tareas ---');
+    return this.tasksService.findAll(); 
+  }
 
   @Post()
   create(@Body() createTaskDto: CreateTaskDto) {
